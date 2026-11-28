@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+header{
+    background-image: url(./1.svg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    height: 800px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+}
+nav,ul{
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+}
+nav,ul,li,a{
+    color: white;
+}
+.li{
+    color: orange;
+}
+.imgs{
+    width: 30px;
+    height: 30px;
+}
+.text{
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    padding-left: 50px;
+}
+.text,h1{
+   width: 100px; 
+}
+.pp{
+    display: flex;
+    justify-content: center;
+}
+p{
+    width: 645px;
+    height: 87px;
+    color: white;
+    padding-left: 50px;
+}
+.btn{
+    background-color: orange;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    border-radius:10px ;
+}
+.box{
+    width:400px ;
+    height:300px ;
+    background-color: orange;
+    color: black;
+}
+.mini_box,p{
+    width: 400px;
+}
+.boxx{
+    width:400px ;
+    height:300px ;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border-radius:10px ;
+}
+
+.card{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top: 50px;
+}
+.trasa,h1{
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+}
+.bb{
+    background-color: rgb(85, 82, 82);
+}
+.ss{
+    background-image: url(./image\ 86.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    height: 800px;
+}
+.ss,h1{
+    padding-left: 100px;
+}
+.malu{
+  width: 610px;
+  height: 354px;
+  top: 242px;
+  left: 314px;
+  border-radius: 10px;
+
+}
+.qq{
+    width: 292px;
+    height: 46px;
+    font-size: 30px;
+    border-radius: 10px;   
+}
+.ff{
+    width: 600px;
+    height: 100px; 
+    font-size: 50px;
+    border-radius: 10px;   
+}
+.aa{
+     width: 292px;
+    height: 46px; 
+    font-size: 30px;  
+    padding-left:20px ;
+    border-radius: 10px;
+}
+.ww{
+     width: 292px;
+    height: 46px; 
+    font-size: 30px;  
+    padding: 10px;
+    border-radius: 10px;
+}
+.tt{
+     width: 292px;
+    height: 46px; 
+    font-size: 30px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.men{
+    width: 1521px;
+}
+.jj{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+}
+
+.yy{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+.kk{
+    width: 600px;
+    height: 46px; 
+    font-size: 30px;  
+    padding-left:20px ;
+    border-radius: 10px;  
+    background-color: orange; 
+}
